@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/OnyxChanger.Core/OnyxChanger.Core.csproj" />
+    <Project Path="src/OnyxChanger/OnyxChanger.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/OnyxChanger.Tests/OnyxChanger.Tests.csproj" />
+  </Folder>
+</Solution>

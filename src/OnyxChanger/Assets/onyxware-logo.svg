@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 600 400" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:affinity="https://www.affinity.studio/" style="fill-rule:evenodd;clip-rule:evenodd;">
+    <rect x="0" y="0" width="600" height="400"/>
+    <g transform="matrix(1,0,0,1,296,210)">
+        <text x="-173.084px" y="0px" style="font-family:'Arial-Black', 'Arial', sans-serif;font-weight:900;font-size:100px;fill:url(#_Linear1);">O<tspan x="-81.783px 9.518px 95.301px " y="0px 0px 0px ">NYX</tspan></text>
+    </g>
+    <path d="M200,240L400,240" style="fill:none;fill-rule:nonzero;stroke:rgb(85,85,85);stroke-width:2px;"/>
+    <g transform="matrix(1,0,0,1,297.6,280)">
+        <text x="-42.755px" y="0px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:24px;fill:rgb(136,136,136);">W<tspan x="-16.193px 4.615px 26.747px " y="0px 0px 0px ">ARE</tspan></text>
+    </g>
+    <defs>
+        <linearGradient id="_Linear1" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0,71.582031,-71.582031,0,-181.083984,-71.582031)"><stop offset="0" style="stop-color:white;stop-opacity:1"/><stop offset="1" style="stop-color:rgb(153,153,153);stop-opacity:1"/></linearGradient>
+    </defs>
+</svg>
