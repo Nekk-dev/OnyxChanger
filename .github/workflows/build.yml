@@ -1,0 +1,38 @@
+name: Build
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: "10.0.x"
+
+      - name: Test
+        run: dotnet test tests/OnyxChanger.Tests -c Release
+
+      - name: Publish single-file exe (win-x64, no .NET install needed)
+        run: dotnet publish src/OnyxChanger/OnyxChanger.csproj -c Release -r win-x64 -o publish
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: OnyxChanger-win-x64
+          path: publish/OnyxChanger.exe
+
+      - name: Create release
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: publish/OnyxChanger.exe
+          generate_release_notes: true
